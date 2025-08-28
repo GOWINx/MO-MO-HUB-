@@ -1,0 +1,243 @@
+<!-- Creating a simple website for MO:MO, where there should be a menu, a gallery, about us section, 
+contact form and login/signup section -->
+
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <!-- Added Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title> MO:MO HUB: The Journey of Your Favorite Bite</title>
+  </head>
+  <body>
+
+    <!--  Attractive Bootstrap Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background: linear-gradient(90deg, #564d49, #b99275); box-shadow: 0 4px 8px rgba(0,0,0,0.3);">
+      <div class="container-fluid">
+        <!-- Brand / Logo -->
+        <a class="navbar-brand fw-bold fs-3 text-warning" href="#">
+           MO:MO HUB
+        </a>
+
+        <!-- Mobile Toggler -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+          data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" 
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link px-3 text-white fw-semibold hover-link" href="menu.html">Menu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-3 text-white fw-semibold hover-link" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-3 text-white fw-semibold hover-link" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-3 text-white fw-semibold hover-link" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-3 text-warning fw-bold hover-link" href="login-signup.html">Login/Signup</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!--  Extra CSS for hover effect -->
+    <style>
+      .hover-link:hover {
+        color: #4cd956 !important;
+        text-decoration: underline;
+        transition: 0.3s;
+      }
+    </style>
+    <!--  Navbar ends -->
+
+    <!-- Header Section starts -->
+    <header>
+      <h1 class="header-title" id="welcome-title">Welcome To MO:MO Hub</h1>
+      <p class="tagline">Your one-stop destination for MO:MO lovers!</p>
+    </header>
+    <!-- Header Section ends -->
+
+    <!-- Main title Section starts -->
+    <h2 class="section-title">History of MO:MO</h2>
+    <!-- Main title Section ends -->
+
+    <!-- Origins Section starts -->
+    <section>
+      <h3 id="origins">Origins</h3>
+      <p class="history-text" id="origins-text">
+        The history of MO:MO is both rich and fascinating. MO:MO is believed to have originated 
+        in Tibet and later spread across Nepal, India, and other parts of Asia. <br />
+        Traditionally, they were prepared with yak meat, but as they spread, different fillings like 
+        vegetables, chicken, and buff became popular. <br />
+        Today, MO:MO is one of the most loved snacks across South Asia and is a proud part of Nepalese cuisine.
+      </p>
+      <!-- Origins Section ends -->
+
+      <!-- Image Section starts -->
+      <img
+        src="https://media.istockphoto.com/id/1264339256/photo/momo-jhol-find.jpg?s=612x612&w=0&k=20&c=HKhc94Wg9aHZhyUAm-xhRb8pNiQ0ueYo8WWLMHHUark="
+        alt="History of Momo"
+        style="
+          width: 70%;
+          height: 70%;
+          border-radius: 10px;
+          display: block;
+          margin: auto;
+        "
+      />
+      <p style="text-align: center; font-style: italic">
+        Image Source:
+       <a href="https://en.wikipedia.org/wiki/Momo_(food)" >
+  History of Momo
+</a>
+  
+      </p>
+      <!-- Image Section ends -->
+
+      <!-- Raise Section started -->
+      <h3 id="origins" class="raise">17th Century: Rise of MO:MO Popularity in Asia</h3>
+      <p class="history-text" id="origins-text">
+        As MO:MO spread beyond Tibet, it gained immense popularity in Nepal and India. Street vendors, 
+        households, and restaurants began serving MO:MO with unique spices and chutneys. <br />
+        Over time, varieties such as fried MO:MO, jhol MO:MO (served with soup), and cheese-filled MO:MO emerged, 
+        making it a versatile delicacy loved by all.
+      </p>
+      <!-- Raise Section ended -->
+
+      <!-- Image Section starts -->
+
+      <img
+        src="data:image/jpeg;base64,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"
+        alt="Momo in Nepal"
+        style="
+          width: 70%;
+          height: 70%;
+          border-radius: 10px;
+          display: block;
+          margin: auto;
+        "
+      />
+      <p style="text-align: center; font-style: italic">
+        Traditional Nepali Jhol MO:MO — via:
+        <a
+          href="https://www.nepalitrends.com/jhol-momo/"
+          >Nepali Trends</a
+        >
+      </p>
+      <!-- Image Section ended -->
+
+      <!-- Article Section starts -->
+      <h3 id="origins" class="replace">18th Century: MO:MO Adapts to Local Tastes</h3>
+      <p class="history-text" id="introduction-text">
+        As MO:MO reached new regions, people started experimenting with fillings and spices. <br />
+        In Nepal, buff and chicken became popular, while in India, paneer and vegetable MO:MO varieties emerged. 
+        Today, MO:MO is enjoyed in countless forms and has become a cultural symbol of togetherness and sharing food.
+      </p>
+      <!-- Article Section ended -->
+
+      <!-- Image Section starts -->
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Momo_nepal.jpg/1280px-Momo_nepal.jpg"
+        alt="Modern Momo Varieties"
+        style="
+          width: 70%;
+          height: 70%;
+          border-radius: 10px;
+          display: block;
+          margin: auto;
+        "
+      />
+      <p style="text-align: center; font-style: italic">
+        Modern MO:MO Varieties — via:
+        <a
+          href="https://www.thamel.com/blog/momo-nepalese-dumpling/"
+          >Thamel.com</a
+        >
+      </p>
+      <!-- Image Section ended -->
+    </section>
+
+    <!--Creating News Letter Section -->
+
+    <h1 class="nl-head" style="margin-top: 60px">
+      Subscribe to Our Newsletter
+    </h1>
+    <section class="newsletter">
+      <form
+        action="/subscribe"
+        method="post"
+        onsubmit="showPopup(); return false;"   <!--Calls the function showPopup()-->
+
+        <label for="name">Your Name</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter your name"
+          required
+        />
+
+        <label for="email">Email Address</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter your email"
+          required
+        />
+
+        <label for="preferences">Select Your Preference</label>
+        <select id="preferences" name="preferences">
+          <option value="momo">MO:MO</option>
+          <option value="fried-momo">Fried MO:MO</option>
+          <option value="news">News</option>
+        </select>
+
+        <label for="comments">Additional Comments</label>
+        <textarea
+          id="comments"
+          name="comments"
+          rows="4"
+          cols="50"
+          placeholder="Let us know your thoughts..."
+        ></textarea>
+
+        <button type="submit">Subscribe</button>
+      </form>
+      <p
+        style="
+          margin-top: 18px;
+          text-align: center;
+          font-size: 17px;
+          color: #ffe6c7;
+        "
+      >
+        Stay updated with the latest MO:MO news and offers!
+      </p>
+    </section>
+
+<!-- Implementing the JS in the code for prompting Thank You! -->
+
+<div id="thankYouPopup">Thank You for subscribing!</div>
+
+
+    <!-- News Letter Section Ends -->
+    <footer class="footer">
+      <p>&copy; 2025  MO:MO HUB . All rights reserved.</p>
+    </footer>
+
+    <!--  Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

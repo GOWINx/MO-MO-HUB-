@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GOWIN MO:MO</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #fafafa;
+      color: #333;
+    }
+
+    /* Hero Section */
+    header {
+      background: url('https://media.istockphoto.com/id/1399708106/photo/restaurant-table-many-different-dishes.jpg?s=2048x2048&w=is&k=20&c=4spcug5u9_DYrtm99ksJFND-rGEA4Zs7LnVkgvFhTec=') no-repeat center center/cover;
+      height: 300px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+    }
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+    }
+    header h2 {
+      font-size: 1.3rem;
+      margin-top: 10px;
+      font-weight: 400;
+    }
+
+    /* Menu Container */
+    .menu-container {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 30px;
+    }
+
+    /* Menu Section */
+    .menu-section {
+      margin-bottom: 40px;
+    }
+    .menu-section h3 {
+      font-size: 2rem;
+      color: #3e2723;
+      border-bottom: 2px solid #d7ccc8;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px dashed #ccc;
+    }
+    .menu-item span:first-child {
+      font-weight: 500;
+    }
+    .menu-item span:last-child {
+      font-weight: 600;
+      color: #5d4037;
+    }
+
+    /* Image Section */
+    .menu-images {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .menu-images img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    /* Footer */
+    .footer {
+      background: #3e2723;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- New Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark" style="background: linear-gradient(90deg, #564d49, #b99275); box-shadow: 0 4px 8px rgba(0,0,0,0.3);">
+    <div class="container-fluid">
+      <!-- Brand / Logo -->
+      <a class="navbar-brand fw-bold fs-3 text-warning" href="#">
+         MO:MO HUB
+      </a>
+
+      <!-- Mobile Toggler -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+        data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" 
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link px-3 text-white fw-semibold hover-link" href="menu.html">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link px-3 text-white fw-semibold hover-link" href="gallery.html">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link px-3 text-white fw-semibold hover-link" href="about.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link px-3 text-white fw-semibold hover-link" href="contact.html">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link px-3 text-warning fw-bold hover-link" href="login-signup.html">Login/Signup</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Navbar ends -->
+
+  <!-- Hero Section -->
+  <header>
+    <h1 style="color: rgb(188, 235, 50); ">GOWIN MO:MO </h1>
+    <h2>Authentic Nepali Dumplings, Fresh & Delicious</h2>
+  </header>
+
+  <!-- Menu Section with Images -->
+  <div class="menu-container">
+    <!-- Left: Menu -->
+    <div>
+      <div class="menu-section">
+        <h3>MO:MO Varieties</h3>
+        <div class="menu-item"><span>Steamed Chicken MO:MO</span> <span>Rs. 180</span></div>
+        <div class="menu-item"><span>Steamed Veg MO:MO</span> <span>Rs. 160</span></div>
+        <div class="menu-item"><span>Buff MO:MO</span> <span>Rs. 190</span></div>
+        <div class="menu-item"><span>Pork MO:MO</span> <span>Rs. 200</span></div>
+      </div>
+
+      <div class="menu-section">
+        <h3>Special MO:MO</h3>
+        <div class="menu-item"><span>Fried MO:MO</span> <span>Rs. 210</span></div>
+        <div class="menu-item"><span>Jhol MO:MO (Spicy Soup)</span> <span>Rs. 220</span></div>
+        <div class="menu-item"><span>Chilli MO:MO</span> <span>Rs. 230</span></div>
+        <div class="menu-item"><span>Cheese MO:MO</span> <span>Rs. 240</span></div>
+      </div>
+    </div>
+    
+
+    <!-- Right: Images -->
+    <div class="menu-images">
+      <img src="https://t4.ftcdn.net/jpg/06/49/25/25/240_F_649252556_Or5vKqP6Gs5yupNjpT4Aj6YzEaFQ2LAq.jpg" alt="Steamed Momo">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0BpYnhi1W0AgBoacEQUV8S1UrJQUKb5ppNg&s" alt="Fried Momo">
+      <img src="https://www.foodpleasureandhealth.com/wp-content/uploads/2013/10/MOMO-500x500.jpg" alt="Jhol Momo">
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 MO:MO HUB. All rights reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
